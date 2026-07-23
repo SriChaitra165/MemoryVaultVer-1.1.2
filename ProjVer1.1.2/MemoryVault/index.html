@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&family=Caveat:wght@600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    
+<div id="loader">
+    <h2 id="loadingText"></h2>
+    <div class="progress">
+        <div class="bar"></div>
+    </div>
+</div>
+
+<nav class="navbar">
+    <div class="logo">
+        Memory Vault
+    </div>
+    <div id="secretHeart" class="heart">
+        🤍
+    </div>  
+    </div>
+</nav>
+
+<div class="sidePanel" id="sidePanel">
+    <button class="backBtn">
+        ← Back
+    </button>
+    <div id="secretHeart" class="heart">
+        🤍
+    </div>
+</div>
+
+<section class="hero">
+    <button class="backBtn">
+        ← Back
+    </button>
+    <div class="background-blobs">
+        <span class="blob"></span>
+        <span class="blob"></span>
+        <span class="blob"></span>
+    </div>
+    <div class="hero-content">
+        <h1 id="heroTitle">
+            Happy Birthday
+            <br>
+            Rishita
+            <span class="heart">🤍</span>
+        </h1>
+
+        <p id="line1"></p>
+        <p id="line2"></p>
+        <p id="line3"></p>
+        <button id="startBtn">
+            Enter Memory Vault
+        </button>
+        <div class="scroll-indicator">
+        </div>
+    </div>
+</section>
+
+
+<section class="hidden content">
+    <button class="backBtn">
+        ← Back
+    </button>
+    <div class="card">
+        <img src="images/img1.jpeg">
+        <p class="typewriter">
+            Very, very, very, very, very Happy Birthday to my Doraemon! ❤️
+            I wish you endless happiness always. 
+            Stay happy just the way you are, keep smiling, keep helping everyone with your kind heart, keep growing, and have a great success in everything you do. 
+            I truly hope all your dreams come true and may this year brings you lots of love, peace, good health, and beautiful memories. 
+            I'm so grateful to have such a sweet, caring, lovely and understanding person like you in my life. 
+            Love you so much! ❤️🎂✨
+        </p>
+        <p class="typewriter">
+            Thanks for existing 🫂✨️💗
+        </p>
+        <p class="typewriter">
+            <br> ~ Vaishnavi
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="images/img2.jpeg">
+        <p class="typewriter">
+            Rishitaaaaa..... firstly wish you happy 20th birthday raaa.
+            Nuvuu chala chala chalaaaa manchidaniviiii  and stay like that. 
+            Keep smiling you look good in it. 
+            Nuvu chalu ra mana group lo manam ani chepanikiii.
+            And once more happy birthday to you.
+        </p>
+        <p class="typewriter">
+            ~ Suhitha
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="images/img3.jpeg">
+        <p class="typewriter">
+            To My Forever Partner in Crime, 
+            ❤️ Happy 20th Birthday Richiii🥰🥂
+            No matter how old we grow, I hope we never stop being the two crazy girls who laugh too loud, make unforgettable memories, and find happiness in the smallest moments
+            Stay happy always 
+        </p>
+        <p class="typewriter">
+            ❤️ U ENDLESSLY 💋💋
+        </p>
+        <p class="typewriter">
+            ~ Meghana
+        </p>
+    </div>
+    <div class="card">
+        <img src="images/img4.jpeg">
+        <p class="typewriter">
+            Happy Birthday, Rishita! 🥳❤️
+        </p>
+        <p class="typewriter">
+            You're the one who always plans our trips, day-outs, and lunch dates, and honestly, our group would be so boring without you! 😂
+            Stay the same joyful, funny, and kind-hearted person you are. 
+            I hope we keep making memories together and continue this beautiful bond for as long as we're on this planet. 🌍❤️
+            Have an amazing birthday! Love you! 🎂✨
+        </p>
+        <p class=""typewriter">
+            ~ Akshaya
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="images/img5.jpeg">
+        <p class="typewriter">
+            Happy Birthday, Rishita! 🎉🤍
+
+Wishing you a day filled with happiness, love, and countless reasons to smile. 
+You're someone who inspires others with your confidence, kindness, and positive energy. 
+May this year bring you exciting opportunities, beautiful memories, and all the success you deserve. 
+Stay exactly the amazing person you are, and never stop shining. Have the best birthday ever! 🫂✨🎂 
+        </p>
+        <p class="typewriter">
+            ~ Sindhu Priya
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="images/img6.jpeg">
+        <p class="typewriter">
+            Happy Birthday, Rishita! 🫂❤️
+
+            Wishing you many more happy returns of the day! 
+            You're one of the strongest, kindest, and sweetest people I've ever met, and truly the big sister of our group. 
+            Thank you for always bringing us together and creating memories we'll cherish forever. 
+            I'm grateful for every laugh and every moment we've shared. 
+            I hope this year brings you endless happiness, success, and everything you've been dreaming of. 
+            Keep smiling and shining—you deserve all the beautiful things life has to offer. Happy Birthday once again! 🎉✨
+        </p>
+        <p class="typewriter">
+                ~ Sharvani
+            </p>
+    </div>
+
+</section>
+
+<section id="secretLetter" class="secret-letter" aria-hidden="true">
+    <div id="secretLoader">
+    <h2 id="loaderType"></h2>
+    </div>
+    <video
+    id="introVideo"
+    playsinline
+    style="display:none;">
+    <source src="video/intro.mp4">
+    </video>
+    <button class="backBtn">
+        ← Back
+    </button>
+    <div class="letter" id="letter">
+        <h1>To Rishita 🤍</h1>
+        <div class="letterText">
+            <!-- Your letter goes here -->
+             <p>Hey Rishita Bangaram,</p>
+             
+
+  <p>
+    How's my surprise? Did you like it? Last year, I couldn't get to give you anything,
+    and it bugged me the entire year. So this year, I wanted to give you something so
+    special that you should remember it forever. And every time you remember it, you
+    should smile a little. With that in my mind, I started thinking, what should I give
+    you, hm? What can I do for my best friend?
+  </p>
+  
+  <p>
+    A tulip bracelet that she adored? Nope, she's having skin allergies.<br>
+    A fake nails kit? She already has it.<br>
+    Skincare? Nope.<br>
+    Lipstick? Perfumes? What if she doesn't like them?
+  </p>
+  
+  <p>
+    This should be something she could adore. Then I was having a deep discussion with
+    ChatGPT, and it coined something: "A custom birthday portfolio," and that turned into
+    "A custom wishes website." And then, I got this idea:
+    "What if we could make our little social media platform? Where we can post and
+    comment, like just the 8 of us?" And that's how Memory Vault was born.
+  </p>
+  
+  <p>
+    Like, imagine, on her birthday, instead of wishing her, if we just sent a QR code of
+    the website? (Ahem, I was also jealous of people who could make a story and put it on
+    their IG, or any social media. I don't have any 😂. You can call it my style of edit.)
+    I just loved the idea. Initially, I thought only I'll wish you like this. But I
+    figured, the more people it has, the bigger the surprise will be, and the happier
+    you'd be. I don't know how many people joined this; I hope all 7 did. 😅
+  </p>
+  
+  <p>
+    I'm sorry I couldn't do my best with this version, given the exams, starting off
+    late, and my limited knowledge in frontend (Edit: This is going to be my first full
+    stack project. 🥰). But can I promise you something? This website will grow along
+    with us. I want it to grow with us so badly. I'll make sure to come back and add more
+    and more features to it, and turn it into an actual website where we all can—or at
+    least the two of us can—use it like our little social media. (That doesn't mean I'll
+    not create my IG account though, hehehe.)
+  </p>
+  
+  <p>
+    And hey, this is not it. I don't want to spoil anything, but there's more to it.
+    This birthday will be one of the most memorable birthdays.
+  </p>
+  
+  <p><strong>Happy Birthday, Richie Rich!!!!!!</strong></p>
+  
+  <p>One of the best people I've ever met.</p>
+  
+  <p>
+    Hope you like this little surprise from me. The reason I didn't include others in the
+    coding part is that I wanted to do something more for you. Something under my own
+    caliber, without depending on anyone or anything. This may be a little imperfect. Or
+    bad, even. But this is something I made. Every line of it. You wouldn't believe how
+    excited I was when I came up with this idea.
+  </p>
+  
+  <p>
+    With Lots of Love and Support
+  </p>
+  
+  <p>
+    ~ Sri Chaitra<br>
+    Your Forever Bestie
+  </p>
+    </div>
+</div>
+<div class="card">
+    <img src="images/letterimg1.jpg">
+    <p class="typewriter">
+        Love you Lots!!!!!
+    </p>
+</div>
+<div class="card">
+        <img src="images/letterimg2.jpg">
+        <p class="typewriter">
+            Remember our little adventure this day?
+        </p>
+    </div>
+<div class="card">
+        <img src="images/letterimg3.jpg">
+        <p class="typewriter">
+            !!! A Cutie Pie is Caught !!!
+            <br> !!!Warning: Cuteness overloaded!!!
+        </p>
+    </div>
+<div class="card">
+        <img src="images/letterimg4.jpg">
+        <p class="typewriter">
+            Well, there's no fun without a little tease hehehehe
+        </p>
+    </div>
+
+
+
+</section>
+
+<footer class="footer">
+    <img src="images/group.png" class="footer-bg">
+    <div class="footer-overlay">
+        <h1>Memory Vault</h1>
+        <p class="version">
+            Version 0.1.1-alpha
+        </p>
+        <div class="terminal">
+            <p><span>Project</span> : Memory Vault</p>
+            <p><span>Status</span> : Successfully Deployed</p>
+            <p><span>Team</span> : Friendship</p>
+            <p><span>Execution</span> : Care</p>
+            <p><span>Presented By</span> : Love</p>
+            <p><span>Runtime</span> : Countless Laughs</p>
+            <p><span>Storage</span> : Forever</p>
+            <br>
+            <p class="update">
+                Last Updated
+                <br>
+                Every time we make another memory.
+            </p>
+        </div>
+        <button id="contactBtn">
+            For more info contact
+        </button>
+        <p id="number" class="hiddenNumber">
+            8897640245
+        </p>
+    </div>
+</footer>
+
+<div class="popup" id="popup">
+    <button class="backBtn">
+        ← Back
+    </button>
+    <div class="popupCard">
+
+        <h2>!!! ACCESS DETECTED !!!</h2>
+        <p>CAUTION: Protected Area.</p>
+        <p>Access without authentication is prohibited.</p>
+        <p>Only authorized members can access this memory.</p>
+        <p>Are you authorized?</p>
+        <input
+        type="password"
+        id="password"
+        placeholder="PASSWORD">
+        <button id="unlockBtn">
+            Authenticate
+        </button>
+    </div>
+</div>
+
+<div id="accessScreen">
+    <h1 id="accessText"></h1>
+</div>
+
+<audio id="music"Footer>
+    <source src="music/HappyBirthday.mp3" type="audio/mp3">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
